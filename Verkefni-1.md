@@ -1,9 +1,9 @@
 Hér er allt fyrir verkefni 1
 
-## Leikur 1 - Roll a Ball
+### Leikur 1 - Roll a Ball
 [Myndband](https://www.youtube.com/shorts/2U0COaPhdLU)
 
-## Leikur 2 - Top Down
+### Leikur 2 - Top Down
 [Myndband](https://www.youtube.com/shorts/2U0COaPhdLU)
 
 ## Svör við spurningum
