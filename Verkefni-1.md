@@ -7,6 +7,8 @@ Hér er allt fyrir verkefni 1
 
 ### Leikur 2 - Top Down
 [Myndband](https://www.youtube.com/shorts/2U0COaPhdLU)
+###
+[Scripts](https://github.com/Haralduragnarss/Tolvuleikjaforritun)
 
 ## Svör við spurningum
 ### Scene View
