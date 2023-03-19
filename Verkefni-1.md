@@ -6,7 +6,7 @@ Hér er allt fyrir verkefni 1
 [Scripts](https://github.com/Haralduragnarss/Tolvuleikjaforritun)
 
 ### Leikur 2 - Top Down
-[Myndband](https://www.youtube.com/shorts/2U0COaPhdLU)
+[Myndband](https://www.youtube.com/watch?v=Nb5fuXaRjXw)
 ###
 [Scripts](https://github.com/Haralduragnarss/Tolvuleikjaforritun)
 
