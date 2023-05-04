@@ -4,4 +4,4 @@
 [Myndband](https://youtu.be/dmGSiGQD0OQ)
 ###
 ### Hér er linkur á möppuna með scriptin og leikinn sjálfann.
-[Scripts](https://github.com/Haralduragnarss/Tolvuleikjaforritu)
+[Scripts](https://github.com/Haralduragnarss/Tolvuleikjaforritun)
